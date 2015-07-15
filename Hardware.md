@@ -4,7 +4,7 @@
 
 * Intel NUC
 * Intel Core i3-5010U 2.1GHz, 8GB, SSD 120GB, Intel HD Graphics 5500
-* [2.000 RON](http://www.altex.ro/sistem-it-intel-nuc-5i3ryh-intel-core-i3-5010u-2-1ghz-4gb-ssd-120gb-intel-hd-graphics-5500-free-dos)
+* [2.100 RON](http://www.altex.ro/sistem-it-intel-nuc-5i3ryh-intel-core-i3-5010u-2-1ghz-4gb-ssd-120gb-intel-hd-graphics-5500-free-dos)
 
 ### Networking
 
