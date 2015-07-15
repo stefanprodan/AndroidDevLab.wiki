@@ -19,7 +19,15 @@ Wifi
 ### Compute
 
 Server
-* HP ProLiant DL320e Gen8
-* Intel Xeon E3-1220 v2 pana la 3.5GHz, 16GB, 4 x 1TB, 350W, Rack 1U
-* [9.000 RON](http://www.altex.ro/produse-it/server-hp-proliant-dl320e-gen8-intel-xeon-e3-1220-v2-pana-la-3-5ghz-16gb-4-x-1tb-350w-rack-1u)
+* HP ProLiant ML310e Gen8
+* Intel Xeon E3-1220 v3, 3.5GHz, 2 x 1TB, 350W, Rack 1U
+* [3.600 RON](http://www.altex.ro/server-hp-proliant-ml310e-gen8-intel-xeon-e3-1220-v3-pana-la-3-5ghz-6gb-2-x-1tb-350w-tower-4u)
+* + 16GB RAM (1.400 RON)
+* + 2 x [1TB HDD](http://www.altex.ro/hard-disk-server-hp-659337-b21-1tb-6g-sata-7200rpm-3-5-inch-lff-midline-non-hot-plug) (2.200 RON)
+
+Server Storage (replace HP disk with SAS)
+* 4 x 2TB [Seagate NL-SAS](http://www.pcgarage.ro/hard-disk-uri-servere/seagate/2tb-sas-7200-rpm-128mb-constellation-es3/)
+* [3.380 RON](http://www.pcgarage.ro/hard-disk-uri-servere/seagate/2tb-sas-7200-rpm-128mb-constellation-es3/)
+
+
 
