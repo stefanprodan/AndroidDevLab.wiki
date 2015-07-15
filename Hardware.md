@@ -29,5 +29,9 @@ Server Storage (replace HP disk with SAS)
 * 4 x 2TB [Seagate NL-SAS](http://www.pcgarage.ro/hard-disk-uri-servere/seagate/2tb-sas-7200-rpm-128mb-constellation-es3/)
 * [3.380 RON](http://www.pcgarage.ro/hard-disk-uri-servere/seagate/2tb-sas-7200-rpm-128mb-constellation-es3/)
 
-
+NAS
+* Synology RackStation RS815
+* [2.900 RON](http://www.pcgarage.ro/nas/synology/rackstation-rs815/)
+* 4 x Seagate Enterprise Capacity 3.5 HDD 6TB 7200RPM 128MB 6Gb/s SATA
+* [9.280 RON](http://www.pcgarage.ro/hard-disk-uri-servere/seagate/enterprise-capacity-35-hdd-6tb-7200rpm-128mb-6gb-s-sata/)
 
