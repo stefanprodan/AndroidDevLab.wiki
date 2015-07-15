@@ -20,3 +20,4 @@
 
 1. [Data Center Specifications](https://github.com/stefanprodan/AndroidDevLab/wiki/Data-Center)
 2. [Workstations Specifications](https://github.com/stefanprodan/AndroidDevLab/wiki/Workstations)
+3. [Price estimation](https://github.com/stefanprodan/AndroidDevLab/wiki/Hardware)
