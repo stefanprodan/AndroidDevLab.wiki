@@ -14,9 +14,9 @@ The laboratory data center hosts the virtualized infrastructure need for the ver
 
 **Virtual machines**
 
-1. Code Management (Ubuntu 14.4)
-2. Continuous Integration (Win 2012 R2)
-3. Infrastructure Orchestrator (Win 2012 R2)
+1. Code management (Ubuntu 14.4)
+2. Continuous integration (Win 2012 R2)
+3. Infrastructure management (Win 2012 R2)
 
 ### Code Management VM
 
@@ -73,3 +73,29 @@ The laboratory data center hosts the virtualized infrastructure need for the ver
 * JavaDoc Plugin 
 * JaCoCo Plugin (code coverage for unit testing)
 * JUnit Plugin (unit testing reporting)
+
+### Infrastructure management VM
+
+VeriTech infrastructure management system
+
+**Features**
+* infrastructure desire state configuration
+* infrastructure health monitoring
+* virtual machine orchestration for Hyper-V
+* automated maintenance tasks for workstations and servers
+* centralized event logging
+* backup management
+
+**VM Setup**
+* 4 VCPU
+* 4 GB RAM
+* Windows Server 2012 R2
+
+**Prerequisites**
+* IIS
+* ASP.NET
+* Redis
+* PostgreSQL
+* AOMEI PXE Boot
+* Windows PowerShell DSC Server
+* Windows Server Update Services WSUS
