@@ -3,10 +3,10 @@
 The laboratory data center hosts the virtualized infrastructure need for the version control, wiki, issue tracker and the continuous integration system. It acts as a centralized infrastructure manager for the development workstations with orchestration, backup and test environment provider as it's side role.
 
 ### Hardware
-* Wifi router IEEE 802.11ac
-* 20 ports GB switch
-* compute node with a minimum of 12 logical processors and 16 GB RAM
-* storage node with a minimum of 5 TB available storage on RAID 5 or 6
+* main server 6-core 16GB RAM 6TB RAID10
+* fail-over/backup server 4-core 16GB RAM 8TB RAID10
+* NAS 2-core 1GB RAM 24TB RAID10
+* switch & wifi router
 
 ### Virtual Host
 * Windows Server 2012 R2 Data Center Edition
