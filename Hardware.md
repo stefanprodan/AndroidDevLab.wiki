@@ -22,7 +22,7 @@ Wifi
 
 **Networking: 425 EUR**
 
-### Compute
+### Computing
 
 Main Server
 * HP ProLiant ML350 Gen9 Tower 5U
