@@ -23,13 +23,3 @@ Server
 * Intel Xeon E3-1220 v2 pana la 3.5GHz, 16GB, 4 x 1TB, 350W, Rack 1U
 * [9.000 RON](http://www.altex.ro/produse-it/server-hp-proliant-dl320e-gen8-intel-xeon-e3-1220-v2-pana-la-3-5ghz-16gb-4-x-1tb-350w-rack-1u)
 
-NAS
-* Synology RackStation RS815
-* [2.900 RON](http://www.pcgarage.ro/nas/synology/rackstation-rs815/)
-
-Storage
-* 4 x 6TB
-* Seagate Enterprise Capacity 3.5 HDD 6TB 7200RPM 128MB 6Gb/s SATA
-* [9.280 RON](http://www.pcgarage.ro/hard-disk-uri-servere/seagate/enterprise-capacity-35-hdd-6tb-7200rpm-128mb-6gb-s-sata/)
-
-**Data center total 25.064 RON**
